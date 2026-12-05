@@ -93,7 +93,7 @@ var game={
     sound:true,
     
     //Loaded map
-    map:3,  
+    map:0,  
     
     //Position of the camera
     camera:{
@@ -19517,7 +19517,7 @@ var drawRayCast=function(x,ox,oy,dx,dy,mapX,mapY,minY,maxY,floorHeight,ceilingHe
                         if(allSorted.fp[i]<allSorted.f[i]){
                             
                             //ty,by,minY,maxY,d,t,l,lerp,wallX
-                            drawWall(x,ty,by,constrain(allSorted.minY[i],minY,maxY),constrain(startY,minY,maxY),allSorted.d[i],allSorted.t[i],allSorted.l[i],allSorted.lerp[i],allSorted.wallX[i],depth);
+                            drawWall(x,ty,by,constrain(allSorted.minY[i],minY,maxY),constrain(ma,minY,maxY),allSorted.d[i],allSorted.t[i],allSorted.l[i],allSorted.lerp[i],allSorted.wallX[i],depth);
                             
                         }
                         
@@ -24474,9 +24474,9 @@ var drawWorld=function(){
         
         drawWallsAndObjects();
         
-        println(quadCount);
+        //println(quadCount);
         
-        println(solidNum);
+        //println(solidNum);
         
         //Reset each list of stripes every frame
         
